@@ -21,7 +21,7 @@ TextureImporter:
     heightScale: 0.25
     normalMapFilter: 0
     flipGreenChannel: 0
-  isReadable: 0
+  isReadable: 1
   streamingMipmaps: 0
   streamingMipmapsPriority: 0
   vTOnly: 0
@@ -133,6 +133,19 @@ TextureImporter:
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
   - serializedVersion: 3
+    buildTarget: Windows Store Apps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
     buildTarget: Server
     maxTextureSize: 2048
     resizeAlgorithm: 0
@@ -154,8 +167,8 @@ TextureImporter:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 480
-        height: 480
+        width: 32
+        height: 32
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -163,8 +176,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 7c7674f8f5bc64037818186829ca97d8
-      internalID: -1741102907
+      spriteID: 28309555e7e630845875ab889fd282ab
+      internalID: -1522587740
       vertices: []
       indices: 
       edges: []
@@ -173,10 +186,10 @@ TextureImporter:
       name: Cat Bin Peak_1
       rect:
         serializedVersion: 2
-        x: 480
+        x: 32
         y: 0
-        width: 480
-        height: 480
+        width: 32
+        height: 32
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -184,8 +197,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 42af8944243fd4ba4b60b88b8e69795f
-      internalID: 764337098
+      spriteID: 1b90d84f756c6cf46b9e383bd74825d4
+      internalID: 1809327353
       vertices: []
       indices: 
       edges: []
@@ -194,10 +207,10 @@ TextureImporter:
       name: Cat Bin Peak_2
       rect:
         serializedVersion: 2
-        x: 960
+        x: 64
         y: 0
-        width: 480
-        height: 480
+        width: 32
+        height: 32
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -205,8 +218,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: b88d0af33a81b4c17ab38815055a84aa
-      internalID: -1263283953
+      spriteID: ba18720af69c4d948abd38de35655102
+      internalID: 370189979
       vertices: []
       indices: 
       edges: []
@@ -215,10 +228,10 @@ TextureImporter:
       name: Cat Bin Peak_3
       rect:
         serializedVersion: 2
-        x: 1440
+        x: 96
         y: 0
-        width: 480
-        height: 480
+        width: 32
+        height: 32
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -226,8 +239,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: d33101a79cabb48178e76604d7ba1dd8
-      internalID: -1334281130
+      spriteID: e7f46191d661dc04eaa0752312f14d9a
+      internalID: -994396276
       vertices: []
       indices: 
       edges: []
@@ -236,10 +249,10 @@ TextureImporter:
       name: Cat Bin Peak_4
       rect:
         serializedVersion: 2
-        x: 1920
+        x: 128
         y: 0
-        width: 480
-        height: 480
+        width: 32
+        height: 32
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -247,8 +260,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 0d3cb4c8eba09446a9886ef08bc2b7b1
-      internalID: -1378081052
+      spriteID: 147fab75283599b468eb26d625908f12
+      internalID: 1879692947
       vertices: []
       indices: 
       edges: []
@@ -257,10 +270,10 @@ TextureImporter:
       name: Cat Bin Peak_5
       rect:
         serializedVersion: 2
-        x: 2400
+        x: 160
         y: 0
-        width: 480
-        height: 480
+        width: 32
+        height: 32
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -268,8 +281,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 68db3bcda90c849c2aa85e7c8cb28124
-      internalID: -1509666970
+      spriteID: 5993fc7dbacfb7e4b9178838e7563ca7
+      internalID: -694439125
       vertices: []
       indices: 
       edges: []
@@ -277,7 +290,7 @@ TextureImporter:
     outline: []
     physicsShape: []
     bones: []
-    spriteID: cb1956b9746b64b92b5fc70695459c3c
+    spriteID: 5e97eb03825dee720800000000000000
     internalID: 0
     vertices: []
     indices: 
@@ -285,12 +298,12 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     nameFileIdTable:
-      Cat Bin Peak_0: -1741102907
-      Cat Bin Peak_1: 764337098
-      Cat Bin Peak_2: -1263283953
-      Cat Bin Peak_3: -1334281130
-      Cat Bin Peak_4: -1378081052
-      Cat Bin Peak_5: -1509666970
+      Cat Bin Peak_0: -1522587740
+      Cat Bin Peak_1: 1809327353
+      Cat Bin Peak_2: 370189979
+      Cat Bin Peak_3: -994396276
+      Cat Bin Peak_4: 1879692947
+      Cat Bin Peak_5: -694439125
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

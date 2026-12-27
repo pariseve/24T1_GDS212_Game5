@@ -5,7 +5,7 @@ public class ObjectSpawner : MonoBehaviour
 {
     public List<GameObject> objectsToSpawn;
     public int numberOfObjects = 3;
-    public Vector3 spawnAreaSize = new Vector3(10f, 0f, 10f);
+    public Vector3 spawnAreaSize = new Vector3(10f, 0.1f, 10f);
 
     void Start()
     {

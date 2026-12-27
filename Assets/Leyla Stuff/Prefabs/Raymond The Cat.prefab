@@ -167,6 +167,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   initialMoveSpeed: 1
+  borderLayer:
+    serializedVersion: 2
+    m_Bits: 0
+  collisionRadius: 0.3
+  collisionOffset: 0.05
 --- !u!50 &6740373716159829541
 Rigidbody2D:
   serializedVersion: 4
@@ -238,7 +243,7 @@ Camera:
   m_Enabled: 1
   serializedVersion: 2
   m_ClearFlags: 1
-  m_BackGroundColor: {r: 0.19215687, g: 0.3019608, b: 0.4745098, a: 0}
+  m_BackGroundColor: {r: 0.21568628, g: 0.42352942, b: 0.5058824, a: 1}
   m_projectionMatrixMode: 1
   m_GateFitMode: 2
   m_FOVAxisMode: 0
@@ -560,6 +565,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   initialMoveSpeed: 5
+  borderLayer:
+    serializedVersion: 2
+    m_Bits: 0
+  collisionRadius: 0.3
+  collisionOffset: 0.05
 --- !u!136 &1266655220142135722
 CapsuleCollider:
   m_ObjectHideFlags: 0
@@ -567,7 +577,7 @@ CapsuleCollider:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6756621158993516065}
-  m_Material: {fileID: 0}
+  m_Material: {fileID: 13400000, guid: dee8da74c9cea594c864460180d635c2, type: 2}
   m_IncludeLayers:
     serializedVersion: 2
     m_Bits: 0
@@ -596,7 +606,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   itemHolder: {fileID: 4799754677245187454}
-  depositLocationPrefab: {fileID: 1776357966266806995, guid: c8f5ae67ef0d41040bdad6aa46bc2f55, type: 3}
 --- !u!1 &8814783132365162659
 GameObject:
   m_ObjectHideFlags: 0
